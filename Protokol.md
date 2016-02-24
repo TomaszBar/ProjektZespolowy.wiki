@@ -1,4 +1,9 @@
-#I Grupa projektowa
+#1. Wstęp
+
+
+#2. Protokół założycielski
+
+##I Grupa projektowa
 Dnia 24.10.2015 roku odbyło się spotkanie założycielskie grupy projektowej. W zebraniu wzięli udział studenci III roku Informatyki z Politechniki Koszalińskiej. Celem spotkania było ustalenie harmonogramu prac nad projektem oraz podziału obowiązków, a także ustalenie schematu działania aplikacji. W skład grupy projektowej wchodzą:
 Tomasz Barański
 Michał Benedysiuk
