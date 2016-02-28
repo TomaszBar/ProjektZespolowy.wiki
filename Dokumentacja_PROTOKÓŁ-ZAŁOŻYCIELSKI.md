@@ -135,8 +135,7 @@ Rozwiązanie grupy następuje po zakończeniu prac projektowych lub wdrożeniu a
 
 16.Postanowienie końcowe:
 
-Każdy z członków dobrowolnie przystąpił do projektu i podporządkowuje się treści niniejszego dokumentu, protokół        
-założycielski sporządzono w trzech jednobrzmiących egzemplarzach   potwierdzonych podpisami wszystkich członków projektu.
+Każdy z członków dobrowolnie przystąpił do projektu i podporządkowuje się treści niniejszego dokumentu, protokół założycielski sporządzono w trzech jednobrzmiących egzemplarzach   potwierdzonych podpisami wszystkich członków projektu.
 Umowa zaczyna obowiązywać w dniu, w którym zostanie podpisana i obowiązuje do 15.06.2016r.
 
 
